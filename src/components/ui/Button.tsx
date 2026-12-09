@@ -1,8 +1,9 @@
 "use client";
 import { motion, type HTMLMotionProps } from "framer-motion";
+import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-type Props = HTMLMotionProps<"button"> & { variant?: "primary" | "accent" | "ghost" | "danger"; loading?: boolean; loadingText?: string };
+type Props = Omit<HTMLMotionProps<"button">, "children"> & { children?: ReactNode; variant?: "primary" | "accent" | "ghost" | "danger"; loading?: boolean; loadingText?: string };
 const styles = {
   primary: "bg-navy-900 text-white hover:bg-navy-700",
   accent: "bg-teal-500 text-white hover:bg-teal-600",
