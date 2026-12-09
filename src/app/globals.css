@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-surface text-ink antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-teal-500 ring-offset-2; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+}
+@layer components {
+  .field { @apply w-full rounded-lg border border-navy-100 bg-white px-3 py-2.5 text-sm placeholder:text-ink/40 focus:border-teal-500; }
+  .card { @apply rounded-xl bg-white shadow-lift; }
+  /* Cards that lift: only on devices that can hover, so touch screens don't get stuck states */
+  .card-lift { @apply transition-all duration-200 ease-out; }
+  @media (hover: hover) { .card-lift:hover, .card-lift:focus-within { @apply -translate-y-1 shadow-lifted; } }
+  .card-lift:active { @apply translate-y-0; }
+  .hero-photo { background-color: #091D35; background-image: radial-gradient(ellipse at 78% 42%, rgba(13,171,145,.13), transparent 34%), linear-gradient(115deg, #091D35 0%, #0D2746 62%, #102d4f 100%); }
+}
+@supports (padding: max(0px)) { .safe-b { padding-bottom: max(1rem, env(safe-area-inset-bottom)); } }
+@media print {
+  header, footer, nav, .no-print { display: none !important; }
+  body { background: #fff; }
+}

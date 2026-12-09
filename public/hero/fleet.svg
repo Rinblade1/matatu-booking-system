@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD8FF"/><stop offset="1" stop-color="#3C6EA8"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16345C"/><stop offset="1" stop-color="#0B2545"/></linearGradient>
+  </defs>
+  <rect y="312" width="1200" height="48" fill="url(#road)"/>
+  <g stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="40 30"><path d="M0 338H1200"/></g>
+  <!-- Coach bus -->
+  <g>
+    <rect x="60" y="92" width="560" height="204" rx="26" fill="#FFFFFF"/>
+    <rect x="60" y="228" width="560" height="30" fill="#0FA98B"/>
+    <rect x="60" y="258" width="560" height="14" fill="#12305E"/>
+    <g fill="url(#glass)"><rect x="92" y="116" width="76" height="86" rx="8"/><rect x="180" y="116" width="76" height="86" rx="8"/><rect x="268" y="116" width="76" height="86" rx="8"/><rect x="356" y="116" width="76" height="86" rx="8"/><rect x="444" y="116" width="76" height="86" rx="8"/><path d="M538 116h56a14 14 0 0 1 14 14v72H538z"/></g>
+    <rect x="96" y="238" width="150" height="14" rx="7" fill="#fff" fill-opacity=".85"/>
+    <rect x="604" y="214" width="22" height="26" rx="6" fill="#FFD166"/>
+    <g><circle cx="180" cy="296" r="38" fill="#101820"/><circle cx="180" cy="296" r="18" fill="#C9D3DF"/><circle cx="480" cy="296" r="38" fill="#101820"/><circle cx="480" cy="296" r="18" fill="#C9D3DF"/></g>
+  </g>
+  <!-- Matatu van -->
+  <g>
+    <path d="M700 296V150a30 30 0 0 1 30-30h210c20 0 32 8 44 26l56 62c8 9 12 18 12 32v56z" fill="#FFFFFF"/>
+    <path d="M700 232h324v24H700z" fill="#0FA98B"/><path d="M700 256h324v12H700z" fill="#12305E"/>
+    <g fill="url(#glass)"><rect x="722" y="140" width="84" height="64" rx="8"/><rect x="818" y="140" width="84" height="64" rx="8"/><path d="M914 140h28c10 0 16 4 22 12l40 50h-90z"/></g>
+    <rect x="1004" y="218" width="26" height="22" rx="6" fill="#FFD166"/>
+    <g><circle cx="800" cy="296" r="34" fill="#101820"/><circle cx="800" cy="296" r="16" fill="#C9D3DF"/><circle cx="970" cy="296" r="34" fill="#101820"/><circle cx="970" cy="296" r="16" fill="#C9D3DF"/></g>
+  </g>
+</svg>
